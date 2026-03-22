@@ -1,0 +1,108 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+    background-color: #fff0f5; /* rosa bem clarinho */
+    text-align: center;
+}
+
+.topo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.foto {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ffc0cb;
+}
+
+h1 {
+    color: #d63384;
+}
+
+button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background-color: #ffc0cb;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffb6c1;
+}
+
+div {
+    background-color: white;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+} 
+
+.contato {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.contato input,
+.contato textarea {
+    width: 200px; 
+    padding: 6px; 
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 13px;
+}
+
+.contato textarea {
+    height: 60px;
+    resize: none;
+}
+
+.newsletter {
+    font-size: 13px;
+}
+
+.linha-final {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.linha-final input {
+    width: 120px; 
+}
+
+.linha-final button {
+    padding: 6px 10px;
+    font-size: 13px;
+}
+
+.tabuleiro {
+            display: grid;
+            grid-template-columns: repeat(3,100px);
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .celula{
+            display: flex;
+            background-color: aliceblue;
+            width: 100px;
+            height: 100px;
+            justify-content: center;
+            align-items: center;
+            font-size: 46px;
+            cursor: pointer;
+
+        }
+
+        #botaoReiniciar{
+            margin-top: 20px;
+            padding: 15px;
+        }

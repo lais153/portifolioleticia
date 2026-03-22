@@ -1,0 +1,110 @@
+  <!DOCTYPE html>
+  <html lang="pt-br">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Portfólio Leticia</title>
+      <link rel="stylesheet" href="portifolio.css">
+      </head>
+
+   <body>
+
+   <div class="topo">
+    <img src="file:///C:/Users/Leticia%20Lais/Pictures/easy-portfolio/Portifolio/WhatsApp%20Image%202026-02-27%20at%2018.46.51.jpeg" alt="Minha foto" class="foto" >
+
+    <h1>Leticia Lais</h1>
+
+    <button onclick="mostrarMensagem()">💗</button>
+    </div>
+
+    <p>Olá, Eu sou estudante de programação e estou aprendendo HTML, CSS e JavaScript.</p>
+
+    <hr>
+
+    <h2>🛠 Habilidades</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Organização</li>
+      </ul>
+
+      <hr>
+
+      <h2>💻 Projetos</h2>
+
+      <div>
+         <h1>Calculadora de aprovação</h1>
+<h5>Verifica se o aluno foi aprovado ou reprovado com base na nota informada.</h5>
+
+<label>Digite a nota do aluno.</label>
+<input type="text" id="nota"/>
+
+
+<button onclick="verificaAprovacao()">Verificar Aprovação</button>
+
+<p id="resultado"></p>
+      </div>
+
+      <div>
+        <h3>Lista de Tarefas</h3>
+        <h5>Permite adicionar tarefas em uma lista. O usuário digita a tarefa e ela aparece na tela ao clicar no botão.</h5>
+
+<input type="text" id="tarefa" placeholder="Digite uma tarefa">
+
+<button onclick="adicionarTarefa()">Adicionar</button>
+
+<ul id="lista"></ul>
+      </div>
+
+      <div>
+    <h1>Jogo da Velha</h1>
+    <h5>Jogo simples onde dois jogadores alternam entre X e O ao clicar nas células.</h5>
+    <div id="tabuleiro-jogo" class="tabuleiro">
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button id="botaoReiniciar">Reiniciar</button>
+</div>
+
+          
+      </div>
+
+      <script src="portifolio.js"></script>
+      <hr>
+
+<h2>Contato</h2>
+
+<form class="contato">
+
+    <input type="text" placeholder="Seu nome" required>
+
+    <input type="email" placeholder="Seu email" required>
+
+    <input type="tel" placeholder="Telefone">
+
+    <input type="text" placeholder="Assunto">
+
+    <textarea placeholder="Digite sua mensagem"></textarea>
+
+    <div class="newsletter">
+        <label>
+            <input type="checkbox">Quero receber novidades
+        </label>
+    </div>
+
+    <div class="linha-final">
+        <input type="date">
+        <button type="submit">Enviar mensagem</button>
+    </div>
+
+</form>
+
+      </body>
+      </html>
